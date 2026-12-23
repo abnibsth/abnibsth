@@ -8,7 +8,7 @@
 
 <!-- ─────────────  TYPING LINE  ───────────── -->
 <a href="https://github.com/abnibsth">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FFFFFF&center=true&vCenter=true&width=620&height=40&lines=Laravel+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Flutter;Building+clean%2C+fast%2C+intuitive+products;From+Indonesia%2C+shipping+to+the+web" alt="Laravel · React · Next.js · Flutter" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FFFFFF&center=true&vCenter=true&width=620&height=40&lines=Laravel+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Flutter;Building+clean%2C+fast%2C+intuitive+products;Based+in+Indonesia%2C+shipping+to+the+web" alt="Laravel · React · Next.js · Flutter" />
 </a>
 
 <br/>
@@ -33,18 +33,18 @@
 
 ## `01` &nbsp;About
 
-Saya **Abni**, software developer asal Indonesia. Fokus saya membangun aplikasi web dan mobile yang **bersih, cepat, dan enak dipakai** — bukan cuma jalan, tapi nyaman dipakai orang lain.
+I'm **Abni**, a software developer from Indonesia. I build web and mobile products that are **clean, fast, and genuinely pleasant to use** — the kind of thing people don't have to think about while they're using it.
 
-Sehari-hari saya pakai **Laravel** untuk backend, **React & Next.js** untuk antarmuka, dan **Flutter** untuk mobile lintas platform.
+Most of my work runs on **Laravel** for the backend, **React & Next.js** for the interface, and **Flutter** when it has to live on a phone. I care about the parts users never see: sane database design, predictable APIs, and a codebase the next person can read.
 
 ```yaml
 name:      Abni Basit Munawar
 location:  Indonesia
 role:      Full-Stack Web & Mobile Developer
-focus:     Laravel · Next.js · Flutter
-status:    Always learning, always shipping
-hobbies:   Gaming · Sports · Exploring tech
-contact:   abni4250@gmail.com
+stack:     Laravel · Next.js · Flutter
+interests: Clean architecture · UI/UX · Performance
+off-work:  Gaming · Sports · Exploring tech
+reach-me:  abni4250@gmail.com
 ```
 
 <br/>
@@ -57,64 +57,64 @@ contact:   abni4250@gmail.com
 <tr>
 <td width="150" valign="middle"><b>Language</b></td>
 <td valign="middle">
-<img src="https://img.shields.io/badge/PHP-0D1117?style=flat-square&logo=php&logoColor=FFFFFF" alt="PHP" />
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=FFFFFF" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Dart-0D1117?style=flat-square&logo=dart&logoColor=FFFFFF" alt="Dart" />
-<img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=FFFFFF" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=FFFFFF" alt="CSS3" />
+<img src="https://img.shields.io/badge/PHP-0D1117?style=flat-square&logo=php" alt="PHP" />
+<img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Dart-0D1117?style=flat-square&logo=dart" alt="Dart" />
+<img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3" alt="CSS3" />
 </td>
 </tr>
 <tr>
 <td valign="middle"><b>Framework</b></td>
 <td valign="middle">
-<img src="https://img.shields.io/badge/Laravel-0D1117?style=flat-square&logo=laravel&logoColor=FFFFFF" alt="Laravel" />
-<img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=FFFFFF" alt="React" />
+<img src="https://img.shields.io/badge/Laravel-0D1117?style=flat-square&logo=laravel" alt="Laravel" />
+<img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react" alt="React" />
 <img src="https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-<img src="https://img.shields.io/badge/Flutter-0D1117?style=flat-square&logo=flutter&logoColor=FFFFFF" alt="Flutter" />
-<img src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js" />
+<img src="https://img.shields.io/badge/Flutter-0D1117?style=flat-square&logo=flutter&logoColor=47C5FB" alt="Flutter" />
+<img src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs" alt="Node.js" />
 <img src="https://img.shields.io/badge/Express-0D1117?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express" />
-<img src="https://img.shields.io/badge/Vite-0D1117?style=flat-square&logo=vite&logoColor=FFFFFF" alt="Vite" />
+<img src="https://img.shields.io/badge/Vite-0D1117?style=flat-square&logo=vite" alt="Vite" />
 </td>
 </tr>
 <tr>
 <td valign="middle"><b>Styling</b></td>
 <td valign="middle">
-<img src="https://img.shields.io/badge/Tailwind_CSS-0D1117?style=flat-square&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Bootstrap-0D1117?style=flat-square&logo=bootstrap&logoColor=FFFFFF" alt="Bootstrap" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-0D1117?style=flat-square&logo=tailwindcss" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/Bootstrap-0D1117?style=flat-square&logo=bootstrap" alt="Bootstrap" />
 </td>
 </tr>
 <tr>
 <td valign="middle"><b>Data</b></td>
 <td valign="middle">
-<img src="https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=FFFFFF" alt="MySQL" />
-<img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=FFFFFF" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=FFFFFF" alt="SQLite" />
-<img src="https://img.shields.io/badge/Firebase-0D1117?style=flat-square&logo=firebase&logoColor=FFFFFF" alt="Firebase" />
-<img src="https://img.shields.io/badge/Supabase-0D1117?style=flat-square&logo=supabase&logoColor=FFFFFF" alt="Supabase" />
-<img src="https://img.shields.io/badge/REST_API-0D1117?style=flat-square&logo=openapiinitiative&logoColor=FFFFFF" alt="REST API" />
+<img src="https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql" alt="MySQL" />
+<img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=4FA6D4" alt="SQLite" />
+<img src="https://img.shields.io/badge/Firebase-0D1117?style=flat-square&logo=firebase" alt="Firebase" />
+<img src="https://img.shields.io/badge/Supabase-0D1117?style=flat-square&logo=supabase" alt="Supabase" />
+<img src="https://img.shields.io/badge/REST_API-0D1117?style=flat-square&logo=openapiinitiative" alt="REST API" />
 </td>
 </tr>
 <tr>
 <td valign="middle"><b>Tooling</b></td>
 <td valign="middle">
-<img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=FFFFFF" alt="Git" />
+<img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" />
-<img src="https://img.shields.io/badge/VS_Code-0D1117?style=flat-square&logo=visualstudiocode&logoColor=FFFFFF" alt="VS Code" />
-<img src="https://img.shields.io/badge/Postman-0D1117?style=flat-square&logo=postman&logoColor=FFFFFF" alt="Postman" />
-<img src="https://img.shields.io/badge/Figma-0D1117?style=flat-square&logo=figma&logoColor=FFFFFF" alt="Figma" />
-<img src="https://img.shields.io/badge/Canva-0D1117?style=flat-square&logo=canva&logoColor=FFFFFF" alt="Canva" />
-<img src="https://img.shields.io/badge/NPM-0D1117?style=flat-square&logo=npm&logoColor=FFFFFF" alt="NPM" />
-<img src="https://img.shields.io/badge/Laragon-0D1117?style=flat-square&logo=laragon&logoColor=FFFFFF" alt="Laragon" />
-<img src="https://img.shields.io/badge/PowerShell-0D1117?style=flat-square&logo=powershell&logoColor=FFFFFF" alt="PowerShell" />
-<img src="https://img.shields.io/badge/Prettier-0D1117?style=flat-square&logo=prettier&logoColor=FFFFFF" alt="Prettier" />
-<img src="https://img.shields.io/badge/FFmpeg-0D1117?style=flat-square&logo=ffmpeg&logoColor=FFFFFF" alt="FFmpeg" />
+<img src="https://img.shields.io/badge/VS_Code-0D1117?style=flat-square&logo=visualstudiocode" alt="VS Code" />
+<img src="https://img.shields.io/badge/Postman-0D1117?style=flat-square&logo=postman" alt="Postman" />
+<img src="https://img.shields.io/badge/Figma-0D1117?style=flat-square&logo=figma" alt="Figma" />
+<img src="https://img.shields.io/badge/Canva-0D1117?style=flat-square&logo=canva" alt="Canva" />
+<img src="https://img.shields.io/badge/NPM-0D1117?style=flat-square&logo=npm" alt="NPM" />
+<img src="https://img.shields.io/badge/Laragon-0D1117?style=flat-square&logo=laragon&logoColor=0E83CD" alt="Laragon" />
+<img src="https://img.shields.io/badge/PowerShell-0D1117?style=flat-square&logo=powershell" alt="PowerShell" />
+<img src="https://img.shields.io/badge/Prettier-0D1117?style=flat-square&logo=prettier" alt="Prettier" />
+<img src="https://img.shields.io/badge/FFmpeg-0D1117?style=flat-square&logo=ffmpeg&logoColor=5CB85C" alt="FFmpeg" />
 </td>
 </tr>
 <tr>
 <td valign="middle"><b>Deploy</b></td>
 <td valign="middle">
-<img src="https://img.shields.io/badge/Netlify-0D1117?style=flat-square&logo=netlify&logoColor=FFFFFF" alt="Netlify" />
-<img src="https://img.shields.io/badge/Cloudflare-0D1117?style=flat-square&logo=cloudflare&logoColor=FFFFFF" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/Netlify-0D1117?style=flat-square&logo=netlify" alt="Netlify" />
+<img src="https://img.shields.io/badge/Cloudflare-0D1117?style=flat-square&logo=cloudflare" alt="Cloudflare" />
 </td>
 </tr>
 </table>
@@ -167,7 +167,7 @@ contact:   abni4250@gmail.com
 
 <div align="center">
 
-Terbuka untuk project freelance, kolaborasi, dan ngobrol soal teknologi.
+Open for freelance work, collaboration, and good conversations about tech.
 
 <br/>
 
@@ -180,12 +180,7 @@ Terbuka untuk project freelance, kolaborasi, dan ngobrol soal teknologi.
 <img src="./header.svg" width="100%" alt="Abni Basit Munawar — profile card" />
 
 <br/>
-<br/>
 
 <sub><i>"Code is like humor. When you have to explain it, it's bad."</i> — Cory House</sub>
-
-<br/>
-
-<sub>© Abni Basit Munawar · <a href="https://github.com/abnibsth">github.com/abnibsth</a></sub>
 
 </div>
