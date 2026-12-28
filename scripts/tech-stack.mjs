@@ -16,10 +16,10 @@ const GROUPS = {
   DATA: [['PostgreSQL', 'postgres'], ['MySQL', 'mysql'], ['SQLite', 'sqlite'], ['Firebase', 'firebase'], ['Supabase', 'supabase']],
   FRAMEWORKS: [['Next.js', 'nextjs'], ['React', 'react'], ['Laravel', 'laravel'], ['Flutter', 'flutter'], ['Node.js', 'nodejs'], ['Express', 'express'], ['Vite', 'vite']],
   STYLING: [['Tailwind', 'tailwind'], ['Bootstrap', 'bootstrap'], ['Figma', 'figma'], ['Canva', 'canva', '#00C4CC']],
-  TOOLS: [['Git', 'git'], ['GitHub', 'github'], ['VS Code', 'vscode'], ['Docker', 'docker'], ['Postman', 'postman'], ['npm', 'npm'], ['PowerShell', 'powershell'], ['Laragon', 'laragon', '#2E9BDF'], ['Prettier', 'prettier', '#F7B93E'], ['FFmpeg', 'ffmpeg', '#5CB85C']],
-  DEPLOY: [['Netlify', 'netlify'], ['Cloudflare', 'cloudflare']],
+  TOOLS: [['Git', 'git'], ['GitHub', 'github'], ['VS Code', 'vscode'], ['Postman', 'postman'], ['npm', 'npm'], ['PowerShell', 'powershell'], ['Laragon', 'laragon', '#2E9BDF'], ['Prettier', 'prettier', '#F7B93E'], ['FFmpeg', 'ffmpeg', '#5CB85C']],
+  DEPLOY: [['Vercel', 'vercel'], ['Railway', 'railway', '#FFFFFF'], ['Docker', 'docker'], ['Netlify', 'netlify'], ['Cloudflare', 'cloudflare'], ['Nginx', 'nginx'], ['Caddy', 'caddy', '#3FA9E0'], ['GH Actions', 'githubactions']],
 };
-const WIDE = [['LANGUAGES', 'DATA'], ['FRAMEWORKS', 'STYLING'], ['TOOLS', 'DEPLOY']];
+const WIDE = [['LANGUAGES', 'DATA'], ['FRAMEWORKS', 'STYLING'], ['TOOLS'], ['DEPLOY']];
 const NARROW = [['LANGUAGES'], ['FRAMEWORKS'], ['DATA'], ['STYLING'], ['TOOLS'], ['DEPLOY']];
 
 const LOOP = 18; // seconds
@@ -89,7 +89,7 @@ function draw(logos, narrow) {
   const step = (TOUR[1] - TOUR[0]) / slots.length;
   const cursor = [];
   slots.forEach((slot, i) => {
-    const t = OPEN + 0.1 + i * 0.07, dx = chest.x - slot.x, dy = chest.y - slot.y;
+    const t = OPEN + 0.1 + i * 0.06, dx = chest.x - slot.x, dy = chest.y - slot.y;
     const at = (x, yy, s, o) => `transform:translate(${x.toFixed(1)}px,${yy.toFixed(1)}px) scale(${s});opacity:${o}`;
     animate(`i${i}`, [
       [0, at(dx, dy, 0.2, 0)], [t, at(dx, dy, 0.2, 0)], [t + 0.05, at(dx, dy, 0.3, 1)],

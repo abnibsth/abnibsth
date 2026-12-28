@@ -73,7 +73,7 @@ My recent projects pair **Next.js and TypeScript** with a **Go** or **Laravel** 
 
 <picture>
   <source media="(max-width: 600px)" srcset="./img/tech-stack-mobile.svg">
-  <img src="./img/tech-stack.svg" width="100%" alt="Tech stack. languages: TypeScript, JavaScript, Go, PHP, Dart, Rust, HTML5, CSS3; data: PostgreSQL, MySQL, SQLite, Firebase, Supabase; frameworks: Next.js, React, Laravel, Flutter, Node.js, Express, Vite; styling: Tailwind, Bootstrap, Figma, Canva; tools: Git, GitHub, VS Code, Docker, Postman, npm, PowerShell, Laragon, Prettier, FFmpeg; deploy: Netlify, Cloudflare." />
+  <img src="./img/tech-stack.svg" width="100%" alt="Tech stack. languages: TypeScript, JavaScript, Go, PHP, Dart, Rust, HTML5, CSS3; data: PostgreSQL, MySQL, SQLite, Firebase, Supabase; frameworks: Next.js, React, Laravel, Flutter, Node.js, Express, Vite; styling: Tailwind, Bootstrap, Figma, Canva; tools: Git, GitHub, VS Code, Postman, npm, PowerShell, Laragon, Prettier, FFmpeg; deploy: Vercel, Railway, Docker, Netlify, Cloudflare, Nginx, Caddy, GitHub Actions." />
 </picture>
 
 <br/>
