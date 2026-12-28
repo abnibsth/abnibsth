@@ -152,9 +152,8 @@ My recent projects pair **Next.js and TypeScript** with a **Go** or **Laravel** 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abnibsth/abnibsth/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abnibsth/abnibsth/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution grid snake animation" src="https://raw.githubusercontent.com/abnibsth/abnibsth/output/github-contribution-grid-snake-dark.svg" width="100%">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/abnibsth/abnibsth/output/contribution-run-mobile.svg">
+  <img src="https://raw.githubusercontent.com/abnibsth/abnibsth/output/contribution-run.svg" width="100%" alt="A pixel knight chases a bug and collects my GitHub contributions" />
 </picture>
 
 </div>
