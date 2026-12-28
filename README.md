@@ -39,14 +39,12 @@ I'm **Abni**, a software developer based in Jakarta, Indonesia. I build web and 
 
 My recent projects pair **Next.js and TypeScript** with a **Go** or **Laravel** backend, usually on **PostgreSQL**. For mobile I use **Flutter**.
 
-```yaml
-name:      Abni Basit Munawar
-location:  Jakarta, Indonesia
-role:      Full-Stack Web & Mobile Developer
-campus:    Universitas Bina Sarana Informatika
-website:   https://www.abnibasit.me
-off-work:  Gaming · Sports · Exploring tech
-```
+<a href="https://www.abnibasit.me/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./img/about-mobile.svg">
+    <img src="./img/about.svg" width="100%" alt="Player card: Abni Basit Munawar, full-stack web and mobile developer in Jakarta, Indonesia. A pixel knight runs and slashes bugs." />
+  </picture>
+</a>
 
 <br/>
 
