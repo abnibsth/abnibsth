@@ -132,14 +132,10 @@ My recent projects pair **Next.js and TypeScript** with a **Go** or **Laravel** 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/abnibsth/abnibsth/main/profile-summary-card-output/github_dark/0-profile-details.svg" width="835" alt="Profile details" />
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/abnibsth/abnibsth/main/profile-summary-card-output/github_dark/3-stats.svg" width="415" alt="GitHub stats" />
-<img src="https://raw.githubusercontent.com/abnibsth/abnibsth/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" width="415" alt="Repositories per language" />
-<img src="https://raw.githubusercontent.com/abnibsth/abnibsth/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" width="415" alt="Most commit language" />
-<img src="https://raw.githubusercontent.com/abnibsth/abnibsth/main/profile-summary-card-output/github_dark/4-productive-time.svg" width="415" alt="Productive time" />
+<picture>
+  <source media="(max-width: 600px)" srcset="./img/stats-mobile.svg">
+  <img src="./img/stats.svg" width="100%" alt="Animated GitHub stats: totals, contributions per month, top languages and commits by hour" />
+</picture>
 
 </div>
 

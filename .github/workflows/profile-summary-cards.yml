@@ -32,11 +32,16 @@ jobs:
         run: |
           sed -i -e 's/#0366d6/#ffffff/gI' -e 's/#40c463/#d4d4d8/gI' -e 's/#77909c/#a1a1aa/gI' profile-summary-card-output/github_dark/*.svg
 
+      - name: Draw the Player Stats animation from the cards
+        run: node scripts/player-stats.mjs "$GITHUB_REPOSITORY_OWNER" profile-summary-card-output/github_dark img
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-summary-card-output
+          git add profile-summary-card-output img/stats.svg img/stats-mobile.svg
           git diff --cached --quiet && exit 0
           git commit -m "Generate profile summary cards"
           git pull --rebase origin main

@@ -1,6 +1,7 @@
 // Draws the "Contribution Run" animation from real GitHub contribution data.
 // Usage: GITHUB_TOKEN=... node scripts/contribution-game.mjs <github user> <output dir>
 import { mkdirSync, writeFileSync } from 'node:fs';
+import { BODY, BUG, LEGS_A, LEGS_B, MONO, SWORD, fetchWeeks, sprite } from './shared.mjs';
 
 const [user, outDir] = process.argv.slice(2);
 const token = process.env.GITHUB_TOKEN;
@@ -14,38 +15,6 @@ const RUN = [0.6, 10.6]; // knight crosses the graph
 const WIN = [10.9, 14.2]; // total is shown
 const REFILL = [14.3, 15.4]; // contributions come back
 const LEVELS = { FIRST_QUARTILE: '#4b4b53', SECOND_QUARTILE: '#7c7c86', THIRD_QUARTILE: '#b9b9c0', FOURTH_QUARTILE: '#ffffff' };
-const MONO = `font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace"`;
-
-// Sprites: w white, g grey, d dark grey, k black
-const COLORS = { w: '#ffffff', g: '#a1a1aa', d: '#52525b', k: '#0a0a0b' };
-const BODY = ['..www.........', '.wwwww........', '.ww.ggggg.....', '...ggggggg....', '...gwwwwwww...', '...gkkkkkkk...', '...gwwkwkww...', '...ggwwwwww...', '....ggggggg...', '..ddwwwwwgg...', '.dddwwkwwwg...', '.dddwkkkwwg...', 'dddwwwkwwwg...', 'ddd.wwkwww....', 'dd..ggggggg...'];
-const LEGS_A = ['....ggg.ggg...', '...gg.....gg..', '..ww.......ww.'];
-const LEGS_B = ['.....ggggg....', '......ggg.....', '......wwww....'];
-const SWORD = ['..d............', '..dwwwwwwwwwww.', 'ggdwwwwwwwwwwww', '..dggggggggggg.', '..d............'];
-const BUG = ['..w......w..', '...w....w...', '...wwwwww...', '..wwkwwkww..', 'w.wwwwwwww.w', '.wggwwwwggw.', '..wwwwwwww..', '.w.gwwwwg.w.', 'w..w....w..w'];
-
-function sprite(rows, size) {
-  let out = '';
-  rows.forEach((row, y) => {
-    for (const { 0: run, index } of row.matchAll(/w+|g+|d+|k+/g)) {
-      out += `<rect x="${index * size}" y="${y * size}" width="${run.length * size}" height="${size}" fill="${COLORS[run[0]]}"/>`;
-    }
-  });
-  return out;
-}
-
-async function fetchWeeks() {
-  const query = `query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{weeks{contributionDays{date weekday contributionCount contributionLevel}}}}}}`;
-  const res = await fetch('https://api.github.com/graphql', {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ query, variables: { login: user } }),
-  });
-  const json = await res.json();
-  const calendar = json.data?.user?.contributionsCollection.contributionCalendar;
-  if (!calendar) throw new Error(`GitHub API ${res.status}: ${JSON.stringify(json.errors ?? json)}`);
-  return calendar.weeks.map((w) => w.contributionDays);
-}
 
 function draw(weeks, { width, pitch, cell, period }) {
   const total = weeks.flat().reduce((n, d) => n + d.contributionCount, 0);
@@ -146,7 +115,7 @@ ${filled}
 `;
 }
 
-const weeks = await fetchWeeks();
+const weeks = await fetchWeeks(user, token);
 mkdirSync(outDir, { recursive: true });
 writeFileSync(`${outDir}/contribution-run.svg`, draw(weeks, { width: 840, pitch: 15, cell: 11, period: 'year' }));
 writeFileSync(`${outDir}/contribution-run-mobile.svg`, draw(weeks.slice(-26), { width: 400, pitch: 14, cell: 11, period: '6 months' }));
