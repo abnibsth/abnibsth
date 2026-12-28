@@ -177,7 +177,12 @@ Open for freelance work, collaboration, and good conversations about tech.
 <br/>
 <br/>
 
-<img src="./header.svg" width="100%" alt="Abni Basit Munawar — profile card" />
+<a href="mailto:abni4250@gmail.com">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./img/header-mobile.svg">
+    <img src="./header.svg" width="100%" alt="A pixel knight defeats a dragon boss called Deadline. Stage clear. Got a project? Let's build it together." />
+  </picture>
+</a>
 
 <br/>
 
