@@ -25,3 +25,19 @@ jobs:
           BRANCH_NAME: main
           THEME: github_dark
           UTC_OFFSET: 7
+          AUTO_PUSH: false
+
+      # The action has no black and white theme, so swap its blue and green accents.
+      - name: Recolor cards to black and white
+        run: |
+          sed -i -e 's/#0366d6/#ffffff/gI' -e 's/#40c463/#d4d4d8/gI' -e 's/#77909c/#a1a1aa/gI' profile-summary-card-output/github_dark/*.svg
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-summary-card-output
+          git diff --cached --quiet && exit 0
+          git commit -m "Generate profile summary cards"
+          git pull --rebase origin main
+          git push origin HEAD:main

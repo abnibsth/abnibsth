@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="415" height="180" viewBox="0 0 420 182" role="img" aria-label="PantauDrop: Watches product pages and sends price and restock alerts to Telegram and Discord.">
+  <rect x="0.75" y="0.75" width="418.5" height="180.5" rx="14" fill="#0a0a0b" stroke="#303036" stroke-width="1.5"/>
+  <text x="24" y="49" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">PantauDrop</text>
+  <circle cx="361.8" cy="42" r="3.5" fill="#71717a"/><text x="396" y="46" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="11" letter-spacing="0.6" fill="#a1a1aa" text-anchor="end">MVP</text>
+  <text font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#a1a1aa"><tspan x="24" y="82">Watches product pages and sends price and</tspan><tspan x="24" y="104">restock alerts to Telegram and Discord.</tspan></text>
+  <rect x="24.5" y="133.5" width="70" height="24" rx="12" fill="#1c1c1f" stroke="#3a3a40"/><text x="59" y="150" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#d4d4d8" text-anchor="middle">Next.js</text>
+  <rect x="102.5" y="133.5" width="70" height="24" rx="12" fill="#1c1c1f" stroke="#3a3a40"/><text x="137" y="150" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#d4d4d8" text-anchor="middle">Node.js</text>
+  <rect x="180.5" y="133.5" width="57" height="24" rx="12" fill="#1c1c1f" stroke="#3a3a40"/><text x="208.5" y="150" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="12" fill="#d4d4d8" text-anchor="middle">Redis</text>
+</svg>

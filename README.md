@@ -7,14 +7,16 @@
 <br/>
 
 <!-- ─────────────  TYPING LINE  ───────────── -->
-<a href="https://github.com/abnibsth">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FFFFFF&center=true&vCenter=true&width=620&height=40&lines=Laravel+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Flutter;Building+clean%2C+fast%2C+intuitive+products;Based+in+Indonesia%2C+shipping+to+the+web" alt="Laravel · React · Next.js · Flutter" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=171717&center=true&vCenter=true&width=620&height=40&lines=Next.js+%C2%B7+Go+%C2%B7+Laravel+%C2%B7+Flutter;Full-stack+web+%26+mobile+developer;Based+in+Jakarta%2C+Indonesia">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=FFFFFF&center=true&vCenter=true&width=620&height=40&lines=Next.js+%C2%B7+Go+%C2%B7+Laravel+%C2%B7+Flutter;Full-stack+web+%26+mobile+developer;Based+in+Jakarta%2C+Indonesia" alt="Next.js · Go · Laravel · Flutter" />
+</picture>
 
 <br/>
 
 <!-- ─────────────  SOCIALS  ───────────── -->
-<a href="https://www.linkedin.com/in/abni-basit-munawar-47210a286/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn" /></a>
+<a href="https://www.abnibasit.me/"><img src="https://img.shields.io/badge/abnibasit.me-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=000000" alt="Portfolio website" /></a>
+<a href="https://www.linkedin.com/in/abni-basit-munawar-47210a286/"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
 <a href="https://instagram.com/abnibsth"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=FFFFFF" alt="Instagram" /></a>
 <a href="https://twitter.com/abnibsth"><img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X" /></a>
 <a href="https://discord.com/users/abnibsth"><img src="https://img.shields.io/badge/Discord-0D1117?style=for-the-badge&logo=discord&logoColor=FFFFFF" alt="Discord" /></a>
@@ -33,113 +35,35 @@
 
 ## `01` &nbsp;About
 
-I'm **Abni**, a software developer from Indonesia. I build web and mobile products that are **clean, fast, and genuinely pleasant to use** — the kind of thing people don't have to think about while they're using it.
+I'm **Abni**, a software developer based in Jakarta, Indonesia. I build web and mobile apps, from the database to the interface.
 
-Most of my work runs on **Laravel** for the backend, **React & Next.js** for the interface, and **Flutter** when it has to live on a phone. I care about the parts users never see: sane database design, predictable APIs, and a codebase the next person can read.
+My recent projects pair **Next.js and TypeScript** with a **Go** or **Laravel** backend, usually on **PostgreSQL**. For mobile I use **Flutter**.
 
 ```yaml
 name:      Abni Basit Munawar
-location:  Indonesia
+location:  Jakarta, Indonesia
 role:      Full-Stack Web & Mobile Developer
-stack:     Laravel · Next.js · Flutter
-interests: Clean architecture · UI/UX · Performance
+campus:    Universitas Bina Sarana Informatika
+website:   https://www.abnibasit.me
 off-work:  Gaming · Sports · Exploring tech
-reach-me:  abni4250@gmail.com
 ```
 
 <br/>
 
 ---
 
-## `02` &nbsp;Tech Stack
-
-<table width="100%">
-<tr>
-<td width="150" valign="middle"><b>Language</b></td>
-<td valign="middle">
-<img src="https://img.shields.io/badge/PHP-0D1117?style=flat-square&logo=php" alt="PHP" />
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Dart-0D1117?style=flat-square&logo=dart" alt="Dart" />
-<img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3" alt="CSS3" />
-</td>
-</tr>
-<tr>
-<td valign="middle"><b>Framework</b></td>
-<td valign="middle">
-<img src="https://img.shields.io/badge/Laravel-0D1117?style=flat-square&logo=laravel" alt="Laravel" />
-<img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-<img src="https://img.shields.io/badge/Flutter-0D1117?style=flat-square&logo=flutter&logoColor=47C5FB" alt="Flutter" />
-<img src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express-0D1117?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express" />
-<img src="https://img.shields.io/badge/Vite-0D1117?style=flat-square&logo=vite" alt="Vite" />
-</td>
-</tr>
-<tr>
-<td valign="middle"><b>Styling</b></td>
-<td valign="middle">
-<img src="https://img.shields.io/badge/Tailwind_CSS-0D1117?style=flat-square&logo=tailwindcss" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Bootstrap-0D1117?style=flat-square&logo=bootstrap" alt="Bootstrap" />
-</td>
-</tr>
-<tr>
-<td valign="middle"><b>Data</b></td>
-<td valign="middle">
-<img src="https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql" alt="MySQL" />
-<img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=4FA6D4" alt="SQLite" />
-<img src="https://img.shields.io/badge/Firebase-0D1117?style=flat-square&logo=firebase" alt="Firebase" />
-<img src="https://img.shields.io/badge/Supabase-0D1117?style=flat-square&logo=supabase" alt="Supabase" />
-<img src="https://img.shields.io/badge/REST_API-0D1117?style=flat-square&logo=openapiinitiative" alt="REST API" />
-</td>
-</tr>
-<tr>
-<td valign="middle"><b>Tooling</b></td>
-<td valign="middle">
-<img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" />
-<img src="https://img.shields.io/badge/VS_Code-0D1117?style=flat-square&logo=visualstudiocode" alt="VS Code" />
-<img src="https://img.shields.io/badge/Postman-0D1117?style=flat-square&logo=postman" alt="Postman" />
-<img src="https://img.shields.io/badge/Figma-0D1117?style=flat-square&logo=figma" alt="Figma" />
-<img src="https://img.shields.io/badge/Canva-0D1117?style=flat-square&logo=canva" alt="Canva" />
-<img src="https://img.shields.io/badge/NPM-0D1117?style=flat-square&logo=npm" alt="NPM" />
-<img src="https://img.shields.io/badge/Laragon-0D1117?style=flat-square&logo=laragon&logoColor=0E83CD" alt="Laragon" />
-<img src="https://img.shields.io/badge/PowerShell-0D1117?style=flat-square&logo=powershell" alt="PowerShell" />
-<img src="https://img.shields.io/badge/Prettier-0D1117?style=flat-square&logo=prettier" alt="Prettier" />
-<img src="https://img.shields.io/badge/FFmpeg-0D1117?style=flat-square&logo=ffmpeg&logoColor=5CB85C" alt="FFmpeg" />
-</td>
-</tr>
-<tr>
-<td valign="middle"><b>Deploy</b></td>
-<td valign="middle">
-<img src="https://img.shields.io/badge/Netlify-0D1117?style=flat-square&logo=netlify" alt="Netlify" />
-<img src="https://img.shields.io/badge/Cloudflare-0D1117?style=flat-square&logo=cloudflare" alt="Cloudflare" />
-</td>
-</tr>
-</table>
-
-<br/>
-
----
-
-## `03` &nbsp;Statistics
+## `02` &nbsp;Featured Projects
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/abnibsth/abnibsth/main/profile-summary-card-output/github_dark/0-profile-details.svg" width="98%" alt="Profile details" />
+<a href="https://github.com/abnibsth/lumora"><img src="./img/projects/lumora.svg" width="415" alt="Lumora: Business profiles for Indonesian small businesses, so partners can find them." /></a>
+<a href="https://github.com/abnibsth/creatorflow"><img src="./img/projects/creatorflow.svg" width="415" alt="CreatorFlow: Ideas, scripts, production and publishing schedule for content creators." /></a>
+<a href="https://github.com/abnibsth/plantrip"><img src="./img/projects/plantrip.svg" width="415" alt="PlanTrip: Group trips in one place: vote on spots, build the itinerary, split the costs." /></a>
+<a href="https://github.com/abnibsth/logiclab"><img src="./img/projects/logiclab.svg" width="415" alt="LogicLab: Coding practice and interview prep with timed tests and spaced repetition." /></a>
+<a href="https://github.com/abnibsth/pantaudrop"><img src="./img/projects/pantaudrop.svg" width="415" alt="PantauDrop: Watches product pages and sends price and restock alerts to Telegram and Discord." /></a>
+<a href="https://github.com/abnibsth/pelita-hati"><img src="./img/projects/pelita-hati.svg" width="415" alt="Pelita Hati: Digital Posyandu records for tracking child growth and preventing stunting." /></a>
 
-<br/>
-
-<img src="https://raw.githubusercontent.com/abnibsth/abnibsth/main/profile-summary-card-output/github_dark/3-stats.svg" width="48%" alt="GitHub stats" />
-&nbsp;
-<img src="https://raw.githubusercontent.com/abnibsth/abnibsth/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" width="48%" alt="Repositories per language" />
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/abnibsth/abnibsth/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" width="48%" alt="Most commit language" />
-&nbsp;
-<img src="https://raw.githubusercontent.com/abnibsth/abnibsth/main/profile-summary-card-output/github_dark/4-productive-time.svg" width="48%" alt="Productive time" />
+<a href="https://lumora.bai01.my.id/"><b>Open Lumora live</b></a> &nbsp;·&nbsp; <a href="https://www.abnibasit.me/"><b>See my portfolio</b></a> &nbsp;·&nbsp; <a href="https://github.com/abnibsth?tab=repositories"><b>All repositories</b></a>
 
 </div>
 
@@ -147,7 +71,85 @@ reach-me:  abni4250@gmail.com
 
 ---
 
-## `04` &nbsp;Contribution Graph
+## `03` &nbsp;Tech Stack
+
+<table>
+<tr>
+<td width="130"><b>Languages</b></td>
+<td><img src="https://skillicons.dev/icons?i=ts" width="40" height="40" alt="TypeScript" title="TypeScript" />
+<img src="https://skillicons.dev/icons?i=js" width="40" height="40" alt="JavaScript" title="JavaScript" />
+<img src="https://skillicons.dev/icons?i=go" width="40" height="40" alt="Go" title="Go" />
+<img src="https://skillicons.dev/icons?i=php" width="40" height="40" alt="PHP" title="PHP" />
+<img src="https://skillicons.dev/icons?i=dart" width="40" height="40" alt="Dart" title="Dart" />
+<img src="https://skillicons.dev/icons?i=rust" width="40" height="40" alt="Rust" title="Rust" />
+<img src="https://skillicons.dev/icons?i=html" width="40" height="40" alt="HTML5" title="HTML5" />
+<img src="https://skillicons.dev/icons?i=css" width="40" height="40" alt="CSS3" title="CSS3" /><br/><sub>TypeScript · JavaScript · Go · PHP · Dart · Rust · HTML5 · CSS3</sub></td>
+</tr>
+<tr>
+<td width="130"><b>Frameworks</b></td>
+<td><img src="https://skillicons.dev/icons?i=nextjs" width="40" height="40" alt="Next.js" title="Next.js" />
+<img src="https://skillicons.dev/icons?i=react" width="40" height="40" alt="React" title="React" />
+<img src="https://skillicons.dev/icons?i=laravel" width="40" height="40" alt="Laravel" title="Laravel" />
+<img src="https://skillicons.dev/icons?i=flutter" width="40" height="40" alt="Flutter" title="Flutter" />
+<img src="https://skillicons.dev/icons?i=nodejs" width="40" height="40" alt="Node.js" title="Node.js" />
+<img src="https://skillicons.dev/icons?i=express" width="40" height="40" alt="Express" title="Express" />
+<img src="https://skillicons.dev/icons?i=vite" width="40" height="40" alt="Vite" title="Vite" /><br/><sub>Next.js · React · Laravel · Flutter · Node.js · Express · Vite</sub></td>
+</tr>
+<tr>
+<td width="130"><b>Styling</b></td>
+<td><img src="https://skillicons.dev/icons?i=tailwind" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" />
+<img src="https://skillicons.dev/icons?i=bootstrap" width="40" height="40" alt="Bootstrap" title="Bootstrap" />
+<img src="https://skillicons.dev/icons?i=figma" width="40" height="40" alt="Figma" title="Figma" /><br/><sub>Tailwind CSS · Bootstrap · Figma · Canva</sub></td>
+</tr>
+<tr>
+<td width="130"><b>Data</b></td>
+<td><img src="https://skillicons.dev/icons?i=postgres" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" />
+<img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="MySQL" title="MySQL" />
+<img src="https://skillicons.dev/icons?i=sqlite" width="40" height="40" alt="SQLite" title="SQLite" />
+<img src="https://skillicons.dev/icons?i=firebase" width="40" height="40" alt="Firebase" title="Firebase" />
+<img src="https://skillicons.dev/icons?i=supabase" width="40" height="40" alt="Supabase" title="Supabase" /><br/><sub>PostgreSQL · MySQL · SQLite · Firebase · Supabase</sub></td>
+</tr>
+<tr>
+<td width="130"><b>Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git" title="Git" />
+<img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" title="GitHub" />
+<img src="https://skillicons.dev/icons?i=vscode" width="40" height="40" alt="VS Code" title="VS Code" />
+<img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker" title="Docker" />
+<img src="https://skillicons.dev/icons?i=postman" width="40" height="40" alt="Postman" title="Postman" />
+<img src="https://skillicons.dev/icons?i=npm" width="40" height="40" alt="npm" title="npm" />
+<img src="https://skillicons.dev/icons?i=powershell" width="40" height="40" alt="PowerShell" title="PowerShell" /><br/><sub>Git · GitHub · VS Code · Docker · Postman · npm · PowerShell · Laragon · Prettier · FFmpeg</sub></td>
+</tr>
+<tr>
+<td width="130"><b>Deploy</b></td>
+<td><img src="https://skillicons.dev/icons?i=netlify" width="40" height="40" alt="Netlify" title="Netlify" />
+<img src="https://skillicons.dev/icons?i=cloudflare" width="40" height="40" alt="Cloudflare" title="Cloudflare" /><br/><sub>Netlify · Cloudflare</sub></td>
+</tr>
+</table>
+
+<br/>
+
+---
+
+## `04` &nbsp;Statistics
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/abnibsth/abnibsth/main/profile-summary-card-output/github_dark/0-profile-details.svg" width="835" alt="Profile details" />
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/abnibsth/abnibsth/main/profile-summary-card-output/github_dark/3-stats.svg" width="415" alt="GitHub stats" />
+<img src="https://raw.githubusercontent.com/abnibsth/abnibsth/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" width="415" alt="Repositories per language" />
+<img src="https://raw.githubusercontent.com/abnibsth/abnibsth/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" width="415" alt="Most commit language" />
+<img src="https://raw.githubusercontent.com/abnibsth/abnibsth/main/profile-summary-card-output/github_dark/4-productive-time.svg" width="415" alt="Productive time" />
+
+</div>
+
+<br/>
+
+---
+
+## `05` &nbsp;Contribution Graph
 
 <div align="center">
 
@@ -163,7 +165,7 @@ reach-me:  abni4250@gmail.com
 
 ---
 
-## `05` &nbsp;Let's Work Together
+## `06` &nbsp;Let's Work Together
 
 <div align="center">
 
@@ -172,7 +174,7 @@ Open for freelance work, collaboration, and good conversations about tech.
 <br/>
 
 <a href="mailto:abni4250@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-0D1117?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Send an email" /></a>
-<a href="https://www.linkedin.com/in/abni-basit-munawar-47210a286/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="Connect on LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/abni-basit-munawar-47210a286/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0D1117?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B" alt="Connect on LinkedIn" /></a>
 
 <br/>
 <br/>
