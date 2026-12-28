@@ -71,58 +71,10 @@ My recent projects pair **Next.js and TypeScript** with a **Go** or **Laravel** 
 
 ## `03` &nbsp;Tech Stack
 
-<table>
-<tr>
-<td width="130"><b>Languages</b></td>
-<td><img src="https://skillicons.dev/icons?i=ts" width="40" height="40" alt="TypeScript" title="TypeScript" />
-<img src="https://skillicons.dev/icons?i=js" width="40" height="40" alt="JavaScript" title="JavaScript" />
-<img src="https://skillicons.dev/icons?i=go" width="40" height="40" alt="Go" title="Go" />
-<img src="https://skillicons.dev/icons?i=php" width="40" height="40" alt="PHP" title="PHP" />
-<img src="https://skillicons.dev/icons?i=dart" width="40" height="40" alt="Dart" title="Dart" />
-<img src="https://skillicons.dev/icons?i=rust" width="40" height="40" alt="Rust" title="Rust" />
-<img src="https://skillicons.dev/icons?i=html" width="40" height="40" alt="HTML5" title="HTML5" />
-<img src="https://skillicons.dev/icons?i=css" width="40" height="40" alt="CSS3" title="CSS3" /><br/><sub>TypeScript · JavaScript · Go · PHP · Dart · Rust · HTML5 · CSS3</sub></td>
-</tr>
-<tr>
-<td width="130"><b>Frameworks</b></td>
-<td><img src="https://skillicons.dev/icons?i=nextjs" width="40" height="40" alt="Next.js" title="Next.js" />
-<img src="https://skillicons.dev/icons?i=react" width="40" height="40" alt="React" title="React" />
-<img src="https://skillicons.dev/icons?i=laravel" width="40" height="40" alt="Laravel" title="Laravel" />
-<img src="https://skillicons.dev/icons?i=flutter" width="40" height="40" alt="Flutter" title="Flutter" />
-<img src="https://skillicons.dev/icons?i=nodejs" width="40" height="40" alt="Node.js" title="Node.js" />
-<img src="https://skillicons.dev/icons?i=express" width="40" height="40" alt="Express" title="Express" />
-<img src="https://skillicons.dev/icons?i=vite" width="40" height="40" alt="Vite" title="Vite" /><br/><sub>Next.js · React · Laravel · Flutter · Node.js · Express · Vite</sub></td>
-</tr>
-<tr>
-<td width="130"><b>Styling</b></td>
-<td><img src="https://skillicons.dev/icons?i=tailwind" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" />
-<img src="https://skillicons.dev/icons?i=bootstrap" width="40" height="40" alt="Bootstrap" title="Bootstrap" />
-<img src="https://skillicons.dev/icons?i=figma" width="40" height="40" alt="Figma" title="Figma" /><br/><sub>Tailwind CSS · Bootstrap · Figma · Canva</sub></td>
-</tr>
-<tr>
-<td width="130"><b>Data</b></td>
-<td><img src="https://skillicons.dev/icons?i=postgres" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" />
-<img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="MySQL" title="MySQL" />
-<img src="https://skillicons.dev/icons?i=sqlite" width="40" height="40" alt="SQLite" title="SQLite" />
-<img src="https://skillicons.dev/icons?i=firebase" width="40" height="40" alt="Firebase" title="Firebase" />
-<img src="https://skillicons.dev/icons?i=supabase" width="40" height="40" alt="Supabase" title="Supabase" /><br/><sub>PostgreSQL · MySQL · SQLite · Firebase · Supabase</sub></td>
-</tr>
-<tr>
-<td width="130"><b>Tools</b></td>
-<td><img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git" title="Git" />
-<img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" title="GitHub" />
-<img src="https://skillicons.dev/icons?i=vscode" width="40" height="40" alt="VS Code" title="VS Code" />
-<img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker" title="Docker" />
-<img src="https://skillicons.dev/icons?i=postman" width="40" height="40" alt="Postman" title="Postman" />
-<img src="https://skillicons.dev/icons?i=npm" width="40" height="40" alt="npm" title="npm" />
-<img src="https://skillicons.dev/icons?i=powershell" width="40" height="40" alt="PowerShell" title="PowerShell" /><br/><sub>Git · GitHub · VS Code · Docker · Postman · npm · PowerShell · Laragon · Prettier · FFmpeg</sub></td>
-</tr>
-<tr>
-<td width="130"><b>Deploy</b></td>
-<td><img src="https://skillicons.dev/icons?i=netlify" width="40" height="40" alt="Netlify" title="Netlify" />
-<img src="https://skillicons.dev/icons?i=cloudflare" width="40" height="40" alt="Cloudflare" title="Cloudflare" /><br/><sub>Netlify · Cloudflare</sub></td>
-</tr>
-</table>
+<picture>
+  <source media="(max-width: 600px)" srcset="./img/tech-stack-mobile.svg">
+  <img src="./img/tech-stack.svg" width="100%" alt="Tech stack. languages: TypeScript, JavaScript, Go, PHP, Dart, Rust, HTML5, CSS3; data: PostgreSQL, MySQL, SQLite, Firebase, Supabase; frameworks: Next.js, React, Laravel, Flutter, Node.js, Express, Vite; styling: Tailwind, Bootstrap, Figma, Canva; tools: Git, GitHub, VS Code, Docker, Postman, npm, PowerShell, Laragon, Prettier, FFmpeg; deploy: Netlify, Cloudflare." />
+</picture>
 
 <br/>
 
